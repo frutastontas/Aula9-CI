@@ -59,9 +59,9 @@ Open `.github/workflows/ci.yml` and identify:
 - **`jobs` / `runs-on`:** the job and the machine it runs on (`ubuntu-latest` is a fresh VM from GitHub);
 - **`steps`:** what runs, in order. `uses:` runs a published action, `run:` runs a shell command.
 
-The "Run tests with coverage" step runs the same command as you did locally, plus `--cov-fail-under=50`:
-- coverage ≥ 50% → pytest exits with 0 → the step and the job pass (green check);
-- coverage < 50% → pytest exits with non-zero → the job fails (red cross).
+The "Run tests with coverage" step runs the same command as you did locally, plus `--cov-fail-under=70`:
+- coverage ≥ 70% → pytest exits with 0 → the step and the job pass (green check);
+- coverage < 70% → pytest exits with non-zero → the job fails (red cross).
 
 Push anything to `main` and open the **Actions** tab to watch the first run.
 
